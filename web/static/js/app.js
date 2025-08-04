@@ -101,13 +101,13 @@ class VoiceAssistant {
         this.speedSlider.addEventListener('input', (e) => this.updateSpeedValue(e.target.value));
         
         // TTS Mode
-        this.ttsModeBtn.addEventListener('click', () =3e this.openTTSMode());
-        this.closeTTSBtn.addEventListener('click', () =3e this.closeTTSMode());
-        this.closeTTSFooterBtn.addEventListener('click', () =3e this.closeTTSMode());
-        this.playTTSBtn.addEventListener('click', () =3e this.playTTS());
-        this.stopTTSBtn.addEventListener('click', () =3e this.stopTTS());
-        this.downloadTTSBtn.addEventListener('click', () =3e this.downloadTTS());
-        this.ttsSpeedSlider.addEventListener('input', (e) =3e this.updateTTSSpeedValue(e.target.value));
+        this.ttsModeBtn.addEventListener('click', () => this.openTTSMode());
+        this.closeTTSBtn.addEventListener('click', () => this.closeTTSMode());
+        this.closeTTSFooterBtn.addEventListener('click', () => this.closeTTSMode());
+        this.playTTSBtn.addEventListener('click', () => this.playTTS());
+        this.stopTTSBtn.addEventListener('click', () => this.stopTTS());
+        this.downloadTTSBtn.addEventListener('click', () => this.downloadTTS());
+        this.ttsSpeedSlider.addEventListener('input', (e) => this.updateTTSSpeedValue(e.target.value));
         
         // Close modal when clicking outside
         this.settingsModal.addEventListener('click', (e) => {
@@ -442,16 +442,16 @@ class VoiceAssistant {
         
         // Voice descriptions for better user experience
         const voiceDescriptions = {
-            'v2/en_speaker_0': 'Young female, clear',
-            'v2/en_speaker_1': 'Mature female, professional',
-            'v2/en_speaker_2': 'Soft female, gentle',
-            'v2/en_speaker_3': 'Deep male, authoritative',
-            'v2/en_speaker_4': 'Bright female, energetic',
-            'v2/en_speaker_5': 'Casual male, relaxed',
-            'v2/en_speaker_6': 'Warm female, friendly',
-            'v2/en_speaker_7': 'Professional male, clear',
-            'v2/en_speaker_8': 'Mature male, confident',
-            'v2/en_speaker_9': 'Smooth female, pleasant'
+            'v2/en_speaker_0': 'American female, young adult, clear articulation',
+            'v2/en_speaker_1': 'American female, middle-aged, professional tone',
+            'v2/en_speaker_2': 'American female, soft-spoken, gentle delivery',
+            'v2/en_speaker_3': 'American male, deep voice, authoritative',
+            'v2/en_speaker_4': 'American female, energetic, bright tone',
+            'v2/en_speaker_5': 'American male, casual, relaxed tone',
+            'v2/en_speaker_6': 'American female, warm, conversational',
+            'v2/en_speaker_7': 'American male, professional, clear diction',
+            'v2/en_speaker_8': 'American male, mature, confident delivery',
+            'v2/en_speaker_9': 'American female, smooth, pleasant delivery'
         };
         
         Object.entries(voices).forEach(([category, voiceList]) => {
@@ -570,16 +570,16 @@ class VoiceAssistant {
         
         // Voice descriptions for better user experience
         const voiceDescriptions = {
-            'v2/en_speaker_0': 'Young female, clear',
-            'v2/en_speaker_1': 'Mature female, professional',
-            'v2/en_speaker_2': 'Soft female, gentle',
-            'v2/en_speaker_3': 'Deep male, authoritative',
-            'v2/en_speaker_4': 'Bright female, energetic',
-            'v2/en_speaker_5': 'Casual male, relaxed',
-            'v2/en_speaker_6': 'Warm female, friendly',
-            'v2/en_speaker_7': 'Professional male, clear',
-            'v2/en_speaker_8': 'Mature male, confident',
-            'v2/en_speaker_9': 'Smooth female, pleasant'
+            'v2/en_speaker_0': 'American female, young adult, clear articulation',
+            'v2/en_speaker_1': 'American female, middle-aged, professional tone',
+            'v2/en_speaker_2': 'American female, soft-spoken, gentle delivery',
+            'v2/en_speaker_3': 'American male, deep voice, authoritative',
+            'v2/en_speaker_4': 'American female, energetic, bright tone',
+            'v2/en_speaker_5': 'American male, casual, relaxed tone',
+            'v2/en_speaker_6': 'American female, warm, conversational',
+            'v2/en_speaker_7': 'American male, professional, clear diction',
+            'v2/en_speaker_8': 'American male, mature, confident delivery',
+            'v2/en_speaker_9': 'American female, smooth, pleasant delivery'
         };
         
         Object.entries(voices).forEach(([category, voiceList]) => {

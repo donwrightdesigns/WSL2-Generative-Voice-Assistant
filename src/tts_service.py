@@ -21,54 +21,54 @@ class TextToSpeechService:
             Defaults to "cuda" if available, otherwise "cpu".
         """
         self.device = device
-        self.processor = AutoProcessor.from_pretrained("suno/bark-small")
-        self.model = BarkModel.from_pretrained("suno/bark-small")
+        self.processor = AutoProcessor.from_pretrained("suno/bark")
+        self.model = BarkModel.from_pretrained("suno/bark")
         self.model.to(self.device)
         
         # Default settings
         self.default_voice = "v2/en_speaker_6"  # Warm female, friendly
         self.default_speed = 1.2  # 1.2x faster than normal
         
-        # Available voices (based on actual voice characteristics)
+        # Available voices (based on actual Bark voice characteristics)
         self.available_voices = {
             'English Female Voices': [
-                'v2/en_speaker_0',  # Young female, clear
-                'v2/en_speaker_1',  # Mature female, professional
-                'v2/en_speaker_2',  # Soft female, gentle
-                'v2/en_speaker_4',  # Bright female, energetic
-                'v2/en_speaker_6',  # Warm female, friendly
-                'v2/en_speaker_9'   # Smooth female, pleasant
+                'v2/en_speaker_0',  # American female, young adult, clear articulation
+                'v2/en_speaker_1',  # American female, middle-aged, professional tone
+                'v2/en_speaker_2',  # American female, soft-spoken, gentle delivery
+                'v2/en_speaker_4',  # American female, energetic, bright tone
+                'v2/en_speaker_6',  # American female, warm, conversational
+                'v2/en_speaker_9'   # American female, smooth, pleasant delivery
             ],
             'English Male Voices': [
-                'v2/en_speaker_3',  # Deep male, authoritative
-                'v2/en_speaker_5',  # Casual male, relaxed
-                'v2/en_speaker_7',  # Professional male, clear
-                'v2/en_speaker_8'   # Mature male, confident
+                'v2/en_speaker_3',  # American male, deep voice, authoritative
+                'v2/en_speaker_5',  # American male, casual, relaxed tone
+                'v2/en_speaker_7',  # American male, professional, clear diction
+                'v2/en_speaker_8'   # American male, mature, confident delivery
             ],
-            'Celebrity/Character Voices': [
-                'v2/en_speaker_0',  # Clear, versatile
-                'v2/en_speaker_1',  # Professional narrator
-                'v2/en_speaker_2',  # Soft, storytelling
-                'v2/en_speaker_3',  # Authoritative, news anchor
-                'v2/en_speaker_4',  # Energetic, enthusiastic
-                'v2/en_speaker_5',  # Casual, conversational
-                'v2/en_speaker_6',  # Warm, friendly
-                'v2/en_speaker_7',  # Professional, business
-                'v2/en_speaker_8',  # Confident, mature
-                'v2/en_speaker_9'   # Smooth, pleasant
+            'International English': [
+                'v2/en_speaker_0',  # Neutral American accent
+                'v2/en_speaker_1',  # Slight regional variation
+                'v2/en_speaker_2',  # Soft American accent
+                'v2/en_speaker_3',  # Strong American accent
+                'v2/en_speaker_4',  # West Coast American
+                'v2/en_speaker_5',  # Casual American
+                'v2/en_speaker_6',  # Standard American
+                'v2/en_speaker_7',  # Professional American
+                'v2/en_speaker_8',  # East Coast American
+                'v2/en_speaker_9'   # Neutral American
             ],
             'Other Languages': [
-                'v2/es_speaker_0',  # Spanish
-                'v2/fr_speaker_0',  # French
-                'v2/de_speaker_0',  # German
-                'v2/it_speaker_0',  # Italian
-                'v2/pt_speaker_0',  # Portuguese
-                'v2/pl_speaker_0',  # Polish
-                'v2/zh_speaker_0',  # Chinese
-                'v2/ja_speaker_0',  # Japanese
-                'v2/hi_speaker_0',  # Hindi
-                'v2/tr_speaker_0',  # Turkish
-                'v2/ko_speaker_0'   # Korean
+                'v2/es_speaker_0',  # Spanish (Latin American)
+                'v2/fr_speaker_0',  # French (European)
+                'v2/de_speaker_0',  # German (Standard)
+                'v2/it_speaker_0',  # Italian (Standard)
+                'v2/pt_speaker_0',  # Portuguese (Brazilian)
+                'v2/pl_speaker_0',  # Polish (Standard)
+                'v2/zh_speaker_0',  # Chinese (Mandarin)
+                'v2/ja_speaker_0',  # Japanese (Standard)
+                'v2/hi_speaker_0',  # Hindi (Standard)
+                'v2/tr_speaker_0',  # Turkish (Standard)
+                'v2/ko_speaker_0'   # Korean (Standard)
             ]
         }
 

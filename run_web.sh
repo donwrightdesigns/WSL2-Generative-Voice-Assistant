@@ -42,6 +42,5 @@ echo -e "${GREEN}🚀 Starting Voice Assistant Web Server...${NC}"
 echo -e "${YELLOW}📝 Note: Make sure to allow microphone access in your browser${NC}"
 echo ""
 
-source /home/don/whisper-env/bin/activate
 cd /home/don/voice-assistant/web
-python app.py
+/home/don/miniforge3/bin/conda run --no-capture-output -n voice-assistant-env python app.py
